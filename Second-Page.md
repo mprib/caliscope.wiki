@@ -1,3 +1,3 @@
-# Second Page
+# Heading on Second Page
 
 Just trying some stuff out...
