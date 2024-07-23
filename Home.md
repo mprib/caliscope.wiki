@@ -1,3 +1,1 @@
-Welcome to the pyxy3d wiki!
-
-I'm not sure how this works or relates to the actual `.git` repo, but here we are...
+Please see project documentation here: [](https://mprib.github.io/caliscope/)
